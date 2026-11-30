@@ -5,7 +5,8 @@ function Header(){
     return (
         <header className="header">
             <div className="header__logo">
-                <img src="/logo.png" alt="Logo" />
+                
+                <img src="/alertmanager.svg" alt="Logo"  /><h1>Welcome to SmailoDev</h1>
             </div>
             <nav className="header__nav">
                 <ul>    
