@@ -26,7 +26,8 @@ function CourseCard({ course }) {
 
                 <div className="course-footer">
                     <span className="course-price">
-                        ${course.price}
+                        ${course.price}  
+                        {course.discount && <span className="discount"> Discount</span>}
                     </span>
 
                     <button>View Course</button>

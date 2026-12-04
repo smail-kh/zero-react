@@ -18,7 +18,8 @@ function App() {
             instructor: "Smail",
             duration: "10 hours",
             price: 29,
-            image: htmlimg
+            image: htmlimg,
+            discount: true
         },
         {
             id: 2,
@@ -29,6 +30,7 @@ function App() {
             duration: "20 hours",
             price: 49,
             image: cssimg
+            ,discount: false
         }
     ];
 
@@ -38,7 +40,9 @@ function App() {
     <div className="App">
       <Header />
        <h1>Our Courses</h1>
-      <CoursesGrid courses={courses} />
+      <CoursesGrid courses={courses} >
+        <a href="/courses" className="view-all-courses">View All Courses children test</a>
+      </CoursesGrid>
       <Footer />
     </div>
   )
