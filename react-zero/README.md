@@ -49,6 +49,8 @@ function CoursesGrid({ courses, children }) {
 
 ### Conditional Rendering
 
+note: the empty var is undefinde value ! 
+
 
 Conditional rendering allows us to display different UI elements depending on a condition.
 
@@ -63,4 +65,18 @@ function App() {
   );
 }
 ```
+
+##folder data have the data came from the api and the data is in the json format 
+
+<!-- note  when you when to add loop or conditional rendering inside jsx -->
+
+Note: When you want to add a loop or conditional rendering inside JSX, you can use JavaScript expressions within curly braces `{}`. For example, you can use the `map()` function to loop through an array and render components for each item. example:
+
+```inside jsx file
+{courses.map((course) => (
+  <CourseCard key={course.id} course={course} />
+))}
+```
+
+
 

@@ -1,10 +1,12 @@
-
+/* is not responsive yet the nav button out the border mobile */
 .header {
     background-color: #f8f9fa;
     padding: 20px;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    border-bottom: 1px solid #e6522c;
+    border-radius: 0 0 8px 8px;
 }
 
 .header__logo {
@@ -35,10 +37,32 @@
 
 .header__nav a {
     text-decoration: none;
-    color: #e6522c;
-    font-weight: bold;
+    color: #ccc;
+    /* font-weight: bold; */
 }
 
 .header__nav a:hover {
     color: #ff6f61;
+}
+
+
+.header__actions{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.header__search {
+    padding: 5px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #fff;
+    color: #333;
+}
+
+input.header__search:focus {
+    outline: none;
+    border-color: #e6522c;
+    box-shadow: 0 0 5px rgba(230, 82, 44, 0.5);
+    
 }
