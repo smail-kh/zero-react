@@ -11,7 +11,7 @@ import jsimg from '../assets/images/dev.jpg'
             description: "Learn HTML from scratch.",
             instructor: "Smail",
             duration: "10 hours",
-            price: 29,
+            price: 0,
             image: htmlimg,
             discount: true
         },
@@ -24,7 +24,7 @@ import jsimg from '../assets/images/dev.jpg'
             duration: "20 hours",
             price: 49,
             image: cssimg
-            ,discount: true
+            ,discount: false
         },
         {
             id: 3,
@@ -36,7 +36,19 @@ import jsimg from '../assets/images/dev.jpg'
             price: 79,
             image: jsimg
             ,discount: true
-        }
+        },
+        {
+            id: 4,
+            title: "React for Beginners",
+            category: "Frontend",
+            description: "Get started with React.",
+            instructor: "Smail",
+            duration: "40 hours",
+            price: 99,
+            image: jsimg
+            ,discount: false
+        },
+
     ];
 
 export default courses

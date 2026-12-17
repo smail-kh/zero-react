@@ -1,0 +1,28 @@
+.courses-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #ccc;
+  /* border-radius: 5px; */
+  padding: 20px;
+  gap: 15px;
+}
+
+.courses-card{
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 20px;
+    text-align: center;
+
+}
+
+.courses-info h2 {
+ 
+  font-size: 1.75rem;
+}
+
+.courses-info p {
+  
+  font-size: 1.5rem;
+}

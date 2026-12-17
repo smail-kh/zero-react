@@ -26,7 +26,7 @@ function CourseCard({ course }) {
 
                 <div className="course-footer">
                     <span className="course-price">
-                        ${course.price}  
+                        {course.price===0 ? 'Free' : course.price}
                         {course.discount && <span className="discount"> Discount</span>}
                     </span>
 
