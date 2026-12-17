@@ -78,5 +78,27 @@ Note: When you want to add a loop or conditional rendering inside JSX, you can u
 ))}
 ```
 
+## note in function 
+### using the function with brackets and without brackets
 
+1. **With brackets**: When you call a function with brackets (e.g., `myFunction()`), it executes the function immediately and returns its result.
 
+2. **Without brackets**: When you reference a function without brackets (e.g., `myFunction`), it does not execute the function immediately. Instead, it passes the function itself as a reference, allowing it to be called later, such as in event handlers or callbacks.
+
+3. **Example**:
+
+```jsx
+function handleClick() {
+  console.log('Button clicked!');
+}
+
+onClick={handleClick} // Passes the function reference, will be called when the button is clicked
+onClick={handleClick()} // Executes the function immediately and assigns its return value to onClick
+```
+4. **In case need to pass parameters to the function**: You can use an arrow function to call the function with parameters when needed.
+
+```jsx
+onClick={() => handleClick(param1, param2)} // Calls handleClick with parameters when the button is clicked
+```
+**remmarks**: Using an arrow function in the event handler allows you to pass arguments to the function while still deferring its execution until the event occurs.
+if you use the function with brackets it will execute the function immediately and assign its return value to the event handler, which is not what you want in most cases.

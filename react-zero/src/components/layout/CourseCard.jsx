@@ -2,6 +2,10 @@
 import './style/courseCard.css';
 
 function CourseCard({ course }) {
+    function showCourseDetails() {
+        // Implement the logic to show course details
+        console.log(`Showing details for course: ${course.title}`);
+    }
     return (
         <div className="course-card">
             <img
@@ -30,7 +34,7 @@ function CourseCard({ course }) {
                         {course.discount && <span className="discount"> Discount</span>}
                     </span>
 
-                    <button>View Course</button>
+                    <button type="button" onClick={showCourseDetails} >View Course</button>
                 </div>
             </div>
         </div>
